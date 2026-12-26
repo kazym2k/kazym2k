@@ -1,3 +1,3 @@
-security researcher + ai engineer
+ai engineer + security research
 
 contact: alex@yildiz.sh
